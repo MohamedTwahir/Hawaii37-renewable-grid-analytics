@@ -1,0 +1,15 @@
+Metric,Value
+Number of buses,37.0
+Total generation (MW),1154.6799999999998
+Total generator reactive power (Mvar),9.35
+Total load (MW),1136.29
+Total load reactive power (Mvar),0.0
+Total distributed generation (MW),0.0
+Total distributed reactive power (Mvar),0.0
+Total switched-shunt output (Mvar),30.87
+Generation minus load (MW),18.389999999999873
+Minimum voltage (p.u.),0.97491
+Maximum voltage (p.u.),1.00342
+Average voltage (p.u.),0.988868108108108
+Buses below 0.95 p.u.,0.0
+Buses above 1.05 p.u.,0.0
