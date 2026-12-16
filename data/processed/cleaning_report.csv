@@ -1,0 +1,8 @@
+Column,Missing Before,Values Replaced With Zero,Missing After
+Gen MW,27,27,0
+Gen Mvar,27,27,0
+Load MW,10,10,0
+Load Mvar,10,10,0
+Switched Shunts Mvar,36,36,0
+Dist MW,10,10,0
+Dist Mvar,10,10,0

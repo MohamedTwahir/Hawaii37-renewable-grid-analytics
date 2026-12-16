@@ -1,0 +1,3 @@
+Shunt
+Number of Bus,Name of Bus,ID,Reg Bus Num,Status,Status Branch,Control Mode,Auto Control,Regulates,Actual Mvar,Volt High,Volt Low,Reg Volt,Deviation,Nominal Mvar,Max Mvar,Min Mvar,Range Mvar,Percent Mvar
+16,PALM69,1,16,Closed,,Discrete,YES,Volt,30.87,1.0400,1.0200,0.9822,-0.0378,32.00,32.00,0.00,32.00,100.0
