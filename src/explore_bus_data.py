@@ -81,7 +81,7 @@ print("-" * 55)
 
 print(f"Generation including distributed generation: {net_generation_mw:.2f} MW")
 print(f"Total load: {total_load_mw:.2f} MW")
-print(f"Generation minus load: {balance_difference_mw:.2f} MW")
+print(f"Total Real Losses: {balance_difference_mw:.2f} MW")
 
 
 # ============================================================
@@ -206,7 +206,7 @@ summary = pd.DataFrame({
         "Total distributed generation (MW)",
         "Total distributed reactive power (Mvar)",
         "Total switched-shunt output (Mvar)",
-        "Generation minus load (MW)",
+        "Total Real Losses (MW)",
         "Minimum voltage (p.u.)",
         "Maximum voltage (p.u.)",
         "Average voltage (p.u.)",
