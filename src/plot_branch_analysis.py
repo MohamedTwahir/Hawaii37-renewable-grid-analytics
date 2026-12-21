@@ -173,46 +173,67 @@ bar_colors = loading_data[
     "Loading Category"
 ].map(color_map)
 
-plt.figure(figsize=(15, 20))
+# Create figure and axes.
+fig, ax = plt.subplots(figsize=(15, 20))
 
-plt.barh(
+# Create horizontal bars and store them in 'bars'.
+bars = ax.barh(
     loading_data["Equipment"],
     loading_data["% of MVA Limit (Max)"],
     color=bar_colors
 )
 
-plt.axvline(
+# Add percentage labels to equipment at or above 70%.
+for bar in bars:
+
+    width = bar.get_width()
+
+    if width >= 70:
+        ax.text(
+            width + 0.5,
+            bar.get_y() + bar.get_height() / 2,
+            f"{width:.1f}%",
+            va="center",
+            fontsize=8
+        )
+
+# Add loading reference lines.
+ax.axvline(
     70,
     linestyle=":",
     linewidth=1.5,
     label="70% reference"
 )
 
-plt.axvline(
+ax.axvline(
     90,
     linestyle="--",
     linewidth=1.5,
     label="90% reference"
 )
 
-plt.axvline(
+ax.axvline(
     100,
     linestyle="-.",
     linewidth=1.5,
     label="100% of MVA limit"
 )
 
-plt.title(
+# Chart title and axis labels.
+ax.set_title(
     "Branch and Transformer Loading - Hawaii 37-Bus System"
 )
 
-plt.xlabel("Maximum MVA Loading (%)")
-plt.ylabel("Transmission Equipment")
+ax.set_xlabel("Maximum MVA Loading (%)")
+ax.set_ylabel("Transmission Equipment")
 
-plt.grid(axis="x", linestyle="--", alpha=0.4)
-plt.legend()
+# Formatting.
+ax.grid(axis="x", linestyle="--", alpha=0.4)
+ax.legend()
+
 plt.tight_layout()
 
+# Save chart.
 plt.savefig(
     FIGURE_DIR / "branch_loading.png",
     dpi=300,
@@ -220,6 +241,7 @@ plt.savefig(
 )
 
 plt.close()
+
 
 
 # ==================================================
