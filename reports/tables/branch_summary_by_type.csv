@@ -1,0 +1,3 @@
+Branch Device Type,Equipment_Count,Total_MW_Loss,Total_Mvar_Loss,Average_Loading,Maximum_Loading
+Line,77,17.74,20.740000000000002,39.05194805194805,81.0
+Transformer,12,0.6900000000000001,19.48,30.95,74.9

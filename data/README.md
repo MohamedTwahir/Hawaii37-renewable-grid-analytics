@@ -14,3 +14,11 @@ Later, we can investigate renewable integration scenarios by modifying generatio
     2. Load analysis - calculating total demand and identify largest load buses.
     3. Voltage analysis - inspect voltage magnitudes, identify weakest voltage buses and check voltage deviations.
     4. Reactive power analysis - inspect reactive power and switched shunt compensation.
+
+## Steps to establish baseline assessment:
+1. Bus voltage performance.
+2. Generation and load distribution.
+3. Generator reactive power.
+4. Switched-shunt support.
+5. Tramission loading.
+6. Active and reactive branch losses.
